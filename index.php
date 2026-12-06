@@ -1,0 +1,1 @@
+<?php header("location: /sm/pages/login.php"); exit;?>
