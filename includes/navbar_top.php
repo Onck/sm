@@ -1,11 +1,10 @@
-<!-- navbar top -->
-<div class="pnl_navbar">
-    <button class="btn_navbar_menu" id="btn_navbar_menu" type="button">☰</button>
-    <h2 class="page_title" id="page_title"><?=t($page_title)?></h2>
-    <button class="btn_navbar_profil" id="btn_navbar_profil" type="button">👤</button>
-    <div class="pnl_switch_profil" id="pnl_switch_profil">
-        <button class="btn_navbar_login" id="btn_navbar_login" type="button">Login</button>
-        <button class="btn_navbar_sign_up" id="btn_navbar_sign_up" type="button">Sign Up</button>
-    </div>
-    <div class="pnl_switch_profil_background" id="pnl_switch_profil_background"></div>
+<div class="navbar_top">
+    <button class="navbar_top_menu" id="navbar_top_menu">☰</button>
+    <h2 class="navbar_top_page_title"><?= t($title_page) ?></h2>
+    <button class="navbar_top_profil" id="navbar_top_profil">👤</button>
 </div>
+<div class="navbar_top_panel_menu_pofil" id="navbar_top_panel_menu_pofil">
+    <a class="button_profil_menu_login" href="/sm/auth/login.php">Login</a>
+    <a class="button_profil_menu_signup" href="/sm/auth/signup.php">Sign Up</a>
+</div>
+<div class="profil_back" id="profil_back"></div>
