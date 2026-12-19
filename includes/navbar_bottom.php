@@ -1,22 +1,7 @@
-<!-- navbar bottom -->
-<div class="navbar" id="navbar">
-    <button class="btn_navbar" id="navbar_home" type="button">
-        <div class="navbar_icon">🏠</div>
-        <div class="navbar_txt">Home</div>
-    </button>
-    <button class="btn_navbar" id="navbar_chat" type="button">
-        <div class="navbar_icon">💬</div>
-        <div class="navbar_txt">Chat</div>
-    </button>
-    <button class="btn_navbar tambah" id="navbar_tambah" type="button">
-        +
-    </button>
-    <button class="btn_navbar" id="navbar_help" type="button">
-        <div class="navbar_icon">🎁</div>
-        <div class="navbar_txt">Order</div>
-    </button>
-    <button class="btn_navbar" id="navbar_about" type="button">
-        <div class="navbar_icon">👤</div>
-        <div class="navbar_txt">You</div>
-    </button>
+<div class="navbar_bottom">
+    <a class="navbar_bottom_home" href="/sm/pages/home.php"><pre><span class="button_navbar_bottom_icon">🏠</span><br>Home</pre></a>
+    <a class="navbar_bottom_chat" href="/sm/pages/cht.php"><pre><span class="button_navbar_bottom_icon">💬</span><br>Chat</pre></a>
+    <a class="navbar_bottom_add" href="/sm/pages/add.php">+</a>
+    <a class="navbar_bottom_order" href="/sm/pages/order.php"><pre><span class="button_navbar_bottom_icon">🎁</span><br>Order</pre></a>
+    <a class="navbar_bottom_you" href="/sm/pages/you.php"><pre><span class="button_navbar_bottom_icon">👤</span><br>You</pre></a>
 </div>
