@@ -1,1 +1,1 @@
-<?php header("location: /sm/pages/login.php"); exit;?>
+<?php header("location: /sm/auth/login.php"); exit; ?>
